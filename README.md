@@ -1,191 +1,101 @@
-# Hadiqa Gohar
+<div align="center">
 
-**Agentic AI Engineer | Full-Stack Developer | AI Automation Engineer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,100:cdb4db&height=220&section=header&text=Hadiqa%20Gohar&fontSize=60&fontColor=ffffff&desc=AI%20%26%20Automation%20Engineer%20%E2%9C%A8&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Hadiqa Gohar, AI and Automation Engineer" />
 
-Karachi, Pakistan
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=900&color=F7729D&center=true&vCenter=true&width=600&lines=Hi+there!+Welcome+to+my+little+corner+%F0%9F%8C%B8;I+teach+computers+to+do+boring+tasks+%F0%9F%A4%96;Next.js+%2B+Python+%2B+AI+Agents+%F0%9F%92%96" alt="Typing greeting" />
 
-[Portfolio](https://hadiqa-gohar.vercel.app) · [GitHub](https://github.com/HadiqaGohar) · [LinkedIn](https://www.linkedin.com/in/hadiqa-gohar-b64778300/) · [Email](mailto\:hadiqagohar12@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌸_Portfolio-ff8fab?style=for-the-badge)](https://hadiqa-gohar.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-b5a1e5?style=for-the-badge)](https://www.linkedin.com/in/hadiqa-gohar-b64778300/)
+[![Email](https://img.shields.io/badge/💌_Say_Hello-ffb3c6?style=for-the-badge)](mailto:hadiqagohar12@gmail.com)
 
----
+</div>
 
-## Professional Summary
+## 🎀 A little about me
 
-I am a Full-Stack AI and Automation Engineer with a focus on developing web applications, AI-powered solutions, and agent-based systems.
+```python
+hadiqa = {
+    "role": "Full Stack AI & Automation Engineer | FDE Developer",
+    "now": "AI Engineer Intern (Remote) @ S4S",
+    "studying": "BSCS @ Virtual University of Pakistan",
+    "based_in": "Karachi, Pakistan",
+    "built": "50+ hands-on projects",
+    "mentored": "1500+ students",
+    "certified": "PCAO-F",
+    "next_goal": "CCAO-F",
+}
+```
 
-My technical work combines frontend and backend development with large language models, AI agents, API integrations, and workflow automation. I work primarily with Next.js, TypeScript, Python, and modern AI development tools.
+> 🏆 GIAIC Laptop Award winner, and a Student Leader who loves a good debugging session.
 
-I am currently working as a Remote AI Engineer Intern at S4S while pursuing a Bachelor's degree in Computer Science at Virtual University.
+## 🧁 My toolbox
 
-Alongside development, I have been involved in technical mentoring and student leadership through the Governor Sindh Initiative for GenAI, where I have supported more than 1,500 students in their learning journey.
+<div align="center">
 
-## Professional Experience
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,fastapi,nodejs,docker,kubernetes,gcp,vercel,github,figma&perline=7" alt="Tech stack icons" />
 
-### AI Engineer Intern — S4S
+`OpenAI Agents SDK` `MCP` `RAG` `Claude Code` `Gemini CLI` `Qwen CLI` `OpenCode` `OpenClaw` `Hermes` `Chainlit` `Streamlit`
 
-*Remote | 2026 – Present*
+</div>
 
-- Working on agentic AI projects and practical AI development workflows.
-- Exploring AI-assisted development using OpenCode and OpenClaw.
-- Working with VPS environments and application deployment.
-- Developing document automation workflows using large language models.
-- Gaining practical experience with AI tools and automation systems.
+## 🌟 Things I've built
 
-### Student Leader & Technical Mentor — GIAIC
+<table>
+<tr>
+<td width="50%" valign="top">
 
-*2024 – Present*
+### 🏥 [Medicura AI](https://hg-medicura-ai.vercel.app/)
+A medical assistant copilot.
 
-- Supporting and mentoring more than 1,500 students.
-- Helping students understand programming concepts and resolve technical issues.
-- Assisting learners with hands-on projects and development challenges.
-- Contributing to the learning community through technical guidance.
+</td>
+<td width="50%" valign="top">
 
-### Independent Software Developer
+### 📊 [VigilForge](https://vigilforge.vercel.app/)
+AI omnichannel CRM.
 
-*2024 – Present*
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-- Developed 50+ hands-on projects across web development and AI applications.
-- Built frontend interfaces and backend services.
-- Integrated APIs, authentication systems, and AI capabilities.
-- Worked with modern development frameworks and deployment platforms.
+### ✅ [DoQuanta](https://doquanta.vercel.app/)
+AI task management.
 
-## Technical Skills
+</td>
+<td valign="top">
 
-### Programming Languages
+### 📚 [Neurobotics](https://neurobotics.vercel.app/)
+Interactive AI book.
 
-Python, JavaScript, TypeScript, C++
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### Frontend Development
+### 📝 [Resume Builder](https://hg-ai-resume-builder.vercel.app/)
+ATS-friendly resumes with AI.
 
-React.js, Next.js, HTML5, CSS3, Tailwind CSS, Shadcn UI
+</td>
+<td valign="top">
 
-### Backend Development
+### 🤖 Operonix AI
+My autonomous Digital FTE.
 
-Node.js, FastAPI, Streamlit, Chainlit, REST APIs
+</td>
+</tr>
+</table>
 
-### Artificial Intelligence
+<details>
+<summary><b>🍓 Click for more projects</b></summary>
+<br>
 
-- Generative AI and Large Language Models
-- Agentic AI Development
-- OpenAI Agents SDK
-- Prompt Engineering
-- Context Engineering
-- AI Workflow Automation
-- Retrieval-Augmented Generation (RAG)
-- Model Context Protocol (MCP)
-- AI Application Integration
+[Task Management](https://project.16.jugaar.ai/) · [Support Desk](https://support-desk.16.jugaar.ai/admin/dashboard) · [NotePilot](https://notepilot.16.jugaar.ai/) · [Franzo](https://franzo.16.jugaar.ai/) · [Technama](https://technama.16.jugaar.ai/) · [Voxora AI](https://voxora-ai.16.jugaar.ai/) · [EchoCore AI](https://echocore-ai.vercel.app/) · [GreenLit AI](https://greenlit-ai-navy.vercel.app/) · [LLM Council](https://github.com/HadiqaGohar/LLMCouncil) · [Figma Hackathon](https://figma-design-hackathon.vercel.app/)
 
-### Authentication & Content Management
+</details>
 
-Clerk, Kinde, NextAuth, Better Auth, Sanity
+<div align="center">
 
-### Development & Deployment Tools
+### 💖 Let's build something lovely together
 
-Git, GitHub, Docker, Vercel, Railway, Google Cloud, VPS
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:cdb4db,100:ffafcc&height=110&section=footer" width="100%" alt="" />
 
-### AI Development Tools
-
-OpenCode, Claude Code, Gemini CLI, Qwen CLI, Cursor, Kiro, OpenClaw, Spec-Kit Plus
-
-### Additional Tools & Technologies
-
-Redux, Twilio, Odoo, Hugging Face, Qdrant, NotebookLM, Docusaurus
-
-## Selected Projects
-
-### HG Medicura AI — Medical AI Assistant
-
-[Live Application](https://hg-medicura-ai.vercel.app/)
-
-An AI-powered medical assistant developed for the TiDB AgentX Hackathon 2025. The application uses agent-based reasoning to support symptom analysis, triage, and specialist recommendations.
-
-**Technologies:** OpenAI Agents SDK, Gemini API, FastAPI, TiDB, MongoDB, React, Tailwind CSS.
-
-### HG AI Resume Builder
-
-[Live Application](https://hg-ai-resume-builder.vercel.app/)
-
-An AI-powered resume builder developed for the Code with Kiro Hackathon. Includes ATS-focused resume generation, dynamic templates, and PDF export.
-
-**Technologies:** Next.js, TypeScript, FastAPI, OpenAI Agents SDK, Kiro.
-
-### Operonix AI — Personal AI Assistant
-
-An AI assistant project focused on automating everyday digital tasks through agent-based workflows, local integrations, and human approval mechanisms.
-
-**Technologies:** Python, Claude Code, Obsidian, MCP.
-
-### DoQuanta — AI Task Management Platform
-
-[Live Application](https://doquanta.vercel.app/)
-
-A task management application combining AI assistance, task organization, reminders, and automation.
-
-**Technologies:** Next.js, FastAPI, MCP, Docker, Kubernetes.
-
-### VigilForge CRM
-
-[Live Application](https://vigilforge.vercel.app/)
-
-An omnichannel CRM application designed to manage customer interactions, support tickets, and communication workflows.
-
-**Technologies:** Next.js, FastAPI, WhatsApp integration, Gmail integration, Vercel, Google Cloud.
-
-### Neurobotics AI Book
-
-[Live Application](https://neurobotics.vercel.app/)
-
-An interactive AI-powered book platform featuring a RAG-based chatbot, multilingual support, and persistent conversation history.
-
-**Technologies:** FastAPI, Docusaurus, React, Gemini API, Qdrant, Neon PostgreSQL.
-
-### Figma Design Hackathon
-
-[Live Application](https://figma-design-hackathon.vercel.app/)
-
-A frontend development project focused on translating Figma designs into responsive web interfaces using modern frontend technologies.
-
-**Technologies:** Next.js, TypeScript, Tailwind CSS.
-
-### HG Blogs
-
-A full-stack blogging platform with content management, authentication, subscriptions, and commenting functionality.
-
-**Technologies:** Next.js, Tailwind CSS, Sanity CMS.
-
-[View More Projects](https://hadiqa-gohar.vercel.app/project)
-
-## Education
-
-**Bachelor of Science in Computer Science (BSCS)**
-Virtual University of Pakistan
-2025 – Present
-
-## Achievements & Certifications
-
-- Recipient of the GIAIC Laptop Award for work on cloud-based Generative AI applications.
-- Completed 50+ hands-on development projects.
-- Mentored and supported 1,500+ students through GIAIC.
-- Passed the PCAO-F certification examination.
-
-## Languages
-
-- Urdu — Native
-- English — Limited Working Proficiency
-
-## GitHub Activity
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=HadiqaGohar&show_icons=true&hide_border=true](https://github-readme-stats.vercel.app/api?username=HadiqaGohar\&show_icons=true\&hide_border=true)" alt="GitHub Statistics" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=HadiqaGohar&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=HadiqaGohar\&layout=compact\&hide_border=true)" alt="Most Used Languages" /> \</p>
-
-## Contact
-
-I am interested in software development, AI engineering, automation, and opportunities to build practical technology solutions.
-
-For professional inquiries, project discussions, and collaborations:
-
-- Email: [hadiqaagohar12@gmail.com](mailto\:hadiqaagohar12@gmail.com)
-- LinkedIn: [https://www.linkedin.com/in/hadiqa-gohar-b64778300/](https://www.linkedin.com/in/hadiqa-gohar-b64778300/)
-- Portfolio: [https://hadiqa-gohar.vercel.app](https://hadiqa-gohar.vercel.app)
-- GitHub: [https://github.com/HadiqaGohar](https://github.com/HadiqaGohar)
-
+</div>
